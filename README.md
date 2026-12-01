@@ -32,12 +32,17 @@ Built natively with **Kotlin**, **Jetpack Compose**, **Media3 / ExoPlayer**, and
 
 <div align="center">
 
-| login Platforms | Home & Discovery | Now Playing | Time-Synced Lyrics | Album view | :---: | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/login.jpg" alt="WaveBits Login Screen" width="210" /> | <img src="docs/screenshots/home.jpg" alt="WaveBits Home Screen" width="210" /> | <img src="docs/screenshots/player.jpg" alt="WaveBits Now Playing Screen" width="210" /> | <img src="docs/screenshots/lyrics.jpg" alt="WaveBits Synced Lyrics Screen" width="210" /> | <img src="docs/screenshots/features.jpg" alt="WaveBits Connect & Extensions Screen" width="210" /> |
-| Login with 3 platform (Spotify, Yt music, jiosavan ) | Personalized mixes, source switching, floating glass navigation | Dynamic artwork gradients, smooth seek bar, quick actions | Live glowing synced lyrics with translation & sharing | With live background |
+| Home & Discovery | Now Playing | Time-Synced Lyrics | Album view |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/home.jpg" alt="WaveBits Home Screen" width="210" /> | <img src="docs/screenshots/player.jpg" alt="WaveBits Now Playing Screen" width="210" /> | <img src="docs/screenshots/lyrics.jpg" alt="WaveBits Synced Lyrics Screen" width="210" /> | <img src="docs/screenshots/features.jpg" alt="WaveBits Connect & Extensions Screen" width="210" /> |
+| Personalized mixes, source switching, floating glass navigation | Dynamic artwork gradients, smooth seek bar, quick actions | Live glowing synced lyrics with translation & sharing | With live background |
 
-</div>
+<div align="center">
 
+| Login platforms | YT Music home | songs as mood | Coustom live Background|
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/login.jpg" alt="WaveBits login Screen" width="210" /> | <img src="docs/screenshots/ytmusic.jpg" alt="WaveBits YT Music home Screen" width="210" /> | <img src="docs/screenshots/mood.jpg" alt="WaveBits Synced Lyrics Screen" width="210" /> | <img src="docs/screenshots/background.jpg" alt="WaveBits Connect & Extensions Screen" width="210" /> |
+| Login with Spotify, YT Music , Jio savan | Yt music home ( sync your librery by conect gmail) | pay song as you mood  | set coustom photo or video as background |
 ---
 
 ## 🚀 Features
