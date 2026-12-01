@@ -32,10 +32,9 @@ Built natively with **Kotlin**, **Jetpack Compose**, **Media3 / ExoPlayer**, and
 
 <div align="center">
 
-| Home & Discovery | Now Playing | Time-Synced Lyrics | Album view 
-| :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/home.jpg" alt="WaveBits Home Screen" width="210" /> | <img src="docs/screenshots/player.jpg" alt="WaveBits Now Playing Screen" width="210" /> | <img src="docs/screenshots/lyrics.jpg" alt="WaveBits Synced Lyrics Screen" width="210" /> | <img src="docs/screenshots/features.jpg" alt="WaveBits Connect & Extensions Screen" width="210" /> |
-| Personalized mixes, source switching, floating glass navigation | Dynamic artwork gradients, smooth seek bar, quick actions | Live glowing synced lyrics with translation & sharing | With live background |
+| login Platforms | Home & Discovery | Now Playing | Time-Synced Lyrics | Album view | :---: | :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/login.jpg" alt="WaveBits Login Screen" width="210" /> | <img src="docs/screenshots/home.jpg" alt="WaveBits Home Screen" width="210" /> | <img src="docs/screenshots/player.jpg" alt="WaveBits Now Playing Screen" width="210" /> | <img src="docs/screenshots/lyrics.jpg" alt="WaveBits Synced Lyrics Screen" width="210" /> | <img src="docs/screenshots/features.jpg" alt="WaveBits Connect & Extensions Screen" width="210" /> |
+| Login with 3 platform (Spotify, Yt music, jiosavan ) | Personalized mixes, source switching, floating glass navigation | Dynamic artwork gradients, smooth seek bar, quick actions | Live glowing synced lyrics with translation & sharing | With live background |
 
 </div>
 
